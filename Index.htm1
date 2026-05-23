@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>For My Sister ❤️</title>
+
+<style>
+body{
+  margin:0;
+  height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  font-family:Arial,sans-serif;
+  overflow:hidden;
+  color:white;
+  background:linear-gradient(-45deg,#ff9a9e,#fad0c4,#a18cd1,#fbc2eb);
+  background-size:400% 400%;
+  animation:bg 10s ease infinite;
+}
+
+@keyframes bg{
+  0%{background-position:0% 50%;}
+  50%{background-position:100% 50%;}
+  100%{background-position:0% 50%;}
+}
+
+.container{
+  width:90%;
+  max-width:700px;
+}
+
+h1{
+  font-size:40px;
+  margin-bottom:20px;
+  animation:fade 2s forwards;
+}
+
+p{
+  opacity:0;
+  font-size:20px;
+  margin:15px 0;
+  animation:fade 2s forwards;
+}
+
+@keyframes fade{
+  to{opacity:1;}
+}
+
+.slideshow{
+  position:relative;
+  width:250px;
+  height:250px;
+  margin:auto;
+}
+
+.slide{
+  position:absolute;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  border-radius:20px;
+  opacity:0;
+  animation:slideShow 8s infinite;
+}
+
+.slide:nth-child(1){
+  animation-delay:0s;
+}
+
+.slide:nth-child(2){
+  animation-delay:4s;
+}
+
+@keyframes slideShow{
+  0%{opacity:0;}
+  10%{opacity:1;}
+  40%{opacity:1;}
+  50%{opacity:0;}
+  100%{opacity:0;}
+}
+
+.heart{
+  position:absolute;
+  font-size:20px;
+  animation:float 6s linear infinite;
+}
+
+@keyframes float{
+  0%{transform:translateY(100vh);}
+  100%{transform:translateY(-10vh);}
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>To My Sister ❤️</h1>
+
+<div class="slideshow">
+  <img src="sis1.jpg" class="slide">
+  <img src="sis2.jpg" class="slide">
+</div>
+
+<p style="animation-delay:2s;">
+I don’t say this enough, but I’m really grateful for you.
+</p>
+
+<p style="animation-delay:4s;">
+Thank you for always being part of my life no matter what.
+</p>
+
+<p style="animation-delay:6s;">
+You deserve happiness, peace, love, and everything beautiful.
+</p>
+
+<p style="animation-delay:8s;">
+No matter how much we annoy each other sometimes…
+</p>
+
+<p style="animation-delay:10s;">
+I’ll always care about you ❤️
+</p>
+
+</div>
+
+<script>
+for(let i=0;i<30;i++){
+ let heart=document.createElement("div");
+ heart.className="heart";
+ heart.innerHTML="❤️";
+ heart.style.left=Math.random()*100+"vw";
+ heart.style.animationDuration=(3+Math.random()*5)+"s";
+ document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
